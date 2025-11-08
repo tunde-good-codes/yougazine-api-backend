@@ -2,3 +2,7 @@
 /.idea
 .env
 .env.example
+public-key
+forty3.pub
+forty3
+cacert.pem
